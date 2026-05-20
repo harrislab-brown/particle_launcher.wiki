@@ -12,7 +12,7 @@ The page you're reading right now!
 ### [Repository Overview](https://github.com/harrislab-brown/particle_launcher/wiki/Repository-Overview)
 This page contains an overview of the various directories and files in the repository.
 
-### [Launcher Operation]
+### [Launcher Operation](https://github.com/harrislab-brown/particle_launcher/wiki/Launcher-Operation)
 This page details the operation of the launcher and explains how it works.
 
 ### [Launcher Build Guide](https://github.com/harrislab-brown/particle_launcher/wiki/Launcher-Build-Guide)
