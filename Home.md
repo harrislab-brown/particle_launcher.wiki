@@ -12,8 +12,11 @@ The page you're reading right now!
 ### [Repository Overview](https://github.com/harrislab-brown/particle_launcher/wiki/Repository-Overview)
 This page contains an overview of the various directories and files in the repository.
 
+### [Launcher Operation]
+This page details the operation of the launcher and explains how it works.
+
 ### [Launcher Build Guide](https://github.com/harrislab-brown/particle_launcher/wiki/Launcher-Build-Guide)
 This page is a step-by-step guide for fabricating and assembling the parts of the launcher. 
 
-### [Image Processing Guide](https://github.com/harrislab-brown/particle_launcher/wiki/Image-Processing-Guide)
+### [Image Processing](https://github.com/harrislab-brown/particle_launcher/wiki/Image-Processing-Guide)
 This page has some information about the MATLAB image processing code that was used to evaluate the performance of the launcher for the undergraduate thesis project. It can also be used to measure the velocity and trajectory of launched particles in experiments.********
