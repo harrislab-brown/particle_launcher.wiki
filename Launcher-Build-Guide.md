@@ -2,3 +2,11 @@ Welcome to the build guide for the launcher. It is recommended to read through t
 
 # 3D Printing
 The majority of the launcher components are 3D printed. The components were originally designed to be printed on a Bambu Lab X1-Carbon MEX/FDM printer. The components can of course be printed on a different FDM printer (or perhaps even resin/SLS/MJF/etc.), but some modifications to the CAD files may be necessary to ensure that all the fits and clearances are correct.
+
+##CAD prep (params in fusion and such)
+##slicer setup, print settings
+##post processing
+
+# Hypodermic Tubing
+
+# Final Assembly
