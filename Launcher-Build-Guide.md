@@ -7,9 +7,14 @@ Some tools, skills, and materials are necessary for building this launcher.
 This build guide assumes some familiarity with 3D printing, computer-aided design (CAD), rotary tools (Dremel), laser cutter operation, and heat set inserts. If you are not familiar with any one or more of these, some learning on YouTube and Google may be necessary.
 
 ## Required Tools
-1. FDM 3D Printer.
-a. gg
-2. ff
+1. FDM 3D Printer. The slicer files in the repo and the clearances in the CAD are for the Bambu Lab X1-Carbon printer, but any printer capable of producing similar quality prints should suffice.
+2. Handheld electric drill. Battery-powered drills with a flat surface that the drill can stand upright on are preferable.
+3. Sandpaper. 240-320 grit or similar.
+4. Superglue.
+5. Soldering iron or heat-set insert iron.
+6. Appropriate screwdrivers for your M2.5 and M3 screws.
+
+
 
 ## Required Materials
 link the BOM from the thesis here.
