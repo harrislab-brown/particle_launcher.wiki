@@ -5,7 +5,13 @@ Welcome to the build guide for the launcher. It is recommended to read through t
 # 3D Printing
 The majority of the launcher components are 3D printed. The components were originally designed to be printed on a Bambu Lab X1-Carbon MEX/FDM printer. The components can of course be printed on a different FDM printer (or perhaps even resin/SLS/MJF/etc.), but some modifications to the CAD files may be necessary to ensure that all the fits and clearances are correct.
 
-## CAD prep (params in fusion and such)
+## CAD Preparation
+If printing a launcher for one of the sphere sizes for which files already exist in this repository, and if using a Bambu Lab X1-Carbon MEX/FDM printer, no modification to the CAD files should be necessary. However, if you are using a different printer, printing a different launcher, or if you already tried printing and some parts did not fit, you may need to make some changes. This section will walk you through how to modify the requisite dimensions in the CAD files.
+
+### Hole Size Tester
+The first step is to print the hole size testing jig(s). 
+
+
 ## slicer setup, print settings
 ## post processing
 
