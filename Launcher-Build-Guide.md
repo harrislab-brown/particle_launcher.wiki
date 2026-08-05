@@ -8,6 +8,7 @@ This build guide assumes some familiarity with 3D printing, computer-aided desig
 
 ## Required Tools
 1. www
+2. kk
 ww
 
 ## Required Materials
