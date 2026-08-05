@@ -1,7 +1,17 @@
 Welcome to the build guide for the launcher. It is recommended to read through the [Launcher Operation](https://github.com/harrislab-brown/particle_launcher/wiki/Launcher-Operation) page prior to building the launcher to get a sense of how it works and what all the components are for. If you are curious about the design of the launcher, the [Thesis](https://github.com/harrislab-brown/particle_launcher/tree/main/Thesis) directory contains a document and a presentation which elucidate the design process.
 
-Note: this build guide assumes some familiarity with 3D printing, computer-aided design (CAD), rotary tools (Dremel), laser cutter operation, and heat set inserts. If you are not familiar with any one or more of these, some learning on YouTube and Google may be necessary.
+# Requirements
+Some tools, skills, and materials are necessary for building this launcher.
 
+## Required Skills
+This build guide assumes some familiarity with 3D printing, computer-aided design (CAD), rotary tools (Dremel), laser cutter operation, and heat set inserts. If you are not familiar with any one or more of these, some learning on YouTube and Google may be necessary.
+
+## Required Tools
+1. www
+ww
+
+## Required Materials
+link the BOM from the thesis here.
 
 
 # 3D Printing
