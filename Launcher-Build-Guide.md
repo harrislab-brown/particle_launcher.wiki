@@ -7,9 +7,9 @@ Some tools, skills, and materials are necessary for building this launcher.
 This build guide assumes some familiarity with 3D printing, computer-aided design (CAD), rotary tools (Dremel), laser cutter operation, and heat set inserts. If you are not familiar with any one or more of these, some learning on YouTube and Google may be necessary.
 
 ## Required Tools
-1. www
-2. kk
-ww
+1. FDM 3D Printer.
+a. gg
+2. ff
 
 ## Required Materials
 link the BOM from the thesis here.
