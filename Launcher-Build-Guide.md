@@ -9,7 +9,7 @@ The majority of the launcher components are 3D printed. The components were orig
 If printing a launcher for one of the sphere sizes for which files already exist in this repository, and if using a Bambu Lab X1-Carbon MEX/FDM printer, no modification to the CAD files should be necessary. However, if you are using a different printer, printing a different launcher, or if you already tried printing and some parts did not fit, you may need to make some changes. This section will walk you through how to modify the requisite dimensions in the CAD files.
 
 ### Hole Size Tester
-The first step is to print the hole size testing jig(s). 
+The first step is to print the hole size testing jig(s). There is one for checking bore sizes to acommodate the various pieces of hypodermic tubing, and one for checking the bore size for the compliant retainer. 
 
 
 ## slicer setup, print settings
